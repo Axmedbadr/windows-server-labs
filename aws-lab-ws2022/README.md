@@ -72,7 +72,9 @@ All commands are in [`commands.ps1`](commands.ps1). Screenshots are in [`screens
 
 ## Videos
 
-- Qaybta 1: EC2, RDP, AD DS: *(link YouTube)*
+Channel: [youtube.com/@AfricaTechLab](https://www.youtube.com/@AfricaTechLab)
+
+- Qaybta 1: EC2, RDP, AD DS: *(dhowaan / coming soon)*
 - Qaybta 2: users, lockout, logon hours, shares: *(dhowaan / coming soon)*
 
 ## Lessons learned / Casharrada
