@@ -1,0 +1,21 @@
+# secrets: never commit
+*.pem
+*.ppk
+*.key
+*.rdp
+*password*
+*secret*
+.env
+
+# large media: upload to YouTube instead
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.m4a
+recor/
+recordings/
+
+# course documents (not ours to publish)
+*Assignment*.pdf
+course-docs/
